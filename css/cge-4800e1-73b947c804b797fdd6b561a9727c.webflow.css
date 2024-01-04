@@ -6700,6 +6700,10 @@ figcaption {
   display: flex;
 }
 
+.paragraph-2 {
+  margin-top: 20px;
+}
+
 @media screen and (min-width: 1440px) {
   .grid-2-columns.style---styleguide-wrapper {
     grid-template-columns: .3fr 1fr;
