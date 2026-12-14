@@ -26,7 +26,10 @@
   --orange: #df7439;
   --orange-light: #e98d5a;
   --white: #ffffff;
-  --gutter: clamp(20px, 4.5vw, 64px);
+  --content: 1440px;
+  /* On wide screens the side padding grows so content stops at --content
+     while the coloured bands still run edge to edge. */
+  --gutter: max(clamp(20px, 4.5vw, 64px), calc((100vw - var(--content)) / 2));
   --section: clamp(64px, 8vw, 120px);
 }
 
